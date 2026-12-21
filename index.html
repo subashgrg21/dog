@@ -1,0 +1,141 @@
+
+<!DOCTYPE html>
+<html lang="ja">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>犬の電子書籍ビューアーアプリ</title>
+
+    <link rel="stylesheet" href="css/style.css">
+    <script src="javascript/script.js" defer></script>
+</head>
+
+<body>
+
+    <main class="book">
+
+        <h1>犬の電子書籍ビューアーアプリ</h1>
+        <section class="page active">
+
+            <h2>私は犬である。名前はポチである。</h2>
+
+            <div class="story">
+
+                <p>
+                    私は小さな町の静かな家で生まれた。生まれたとき、目はまだよく見えなかったが、母親の温かさと兄弟たちの声はよく覚えている。
+                </p>
+
+                <p>
+                    ある日、一人の男の子が家にやって来た。男の子は私を見ると、とても嬉しそうな顔をして、私を抱き上げた。
+                </p>
+
+                <p>
+                    それから私は男の子の家で暮らすことになった。毎朝、学校へ行く男の子を玄関まで見送りに行く。
+                </p>
+
+                <p>
+                    天気の良い日には、一緒に公園へ散歩に行く。公園では他の犬たちと遊んだり、ボールを追いかけたりする。
+                </p>
+
+                <p>
+                    私は言葉を話すことはできない。しかし、家族の気持ちはよく分かる。
+                </p>
+
+            </div>
+
+        </section>
+
+        <section class="page">
+
+            <h2>🐶 ポチとあそぼう！</h2>
+
+            <div class="game-container">
+
+                <h3>ポチのお世話ゲーム</h3>
+
+                <p>ポチと遊んで、幸せにしてあげよう！</p>
+
+                <button type="button" id="dogBtn"
+                    class="dog-character">
+
+                    <img src="pochi.png" alt="ポチの写真">
+
+                </button>
+
+                <h3 id="dogMessage">
+                    こんにちは！一緒に遊ぼう！
+                </h3>
+
+                <div class="game-score">
+
+                    <p>⭐ ポチの幸せポイント</p>
+
+                    <span id="score">0</span> 点
+
+                </div>
+
+                <div class="happiness-box">
+
+                    <p>ポチの幸せ度</p>
+
+                    <div class="happiness-bar">
+
+                        <div id="happiness"
+                            class="happiness">
+                        </div>
+
+                    </div>
+
+                </div>
+
+                <div class="game-actions">
+
+                    <button type="button" id="feedBtn">
+                        🍖 ごはんをあげる
+                    </button>
+
+                    <button type="button" id="playBtn">
+                        ⚽ 一緒に遊ぶ
+                    </button>
+
+                </div>
+
+                <button type="button" id="resetBtn"
+                    class="reset-button">
+
+                    🔄 ゲームをリセット
+
+                </button>
+
+            </div>
+
+        </section>
+
+        <div class="page-buttons">
+
+            <button type="button" id="prevBtn">
+                前のページ
+            </button>
+
+            <span id="pageNumber">1 / 2</span>
+
+            <button type="button" id="nextBtn">
+                次のページ
+            </button>
+
+        </div>
+
+    </main>
+
+
+    <footer>
+
+        <p>Copyright © 2026 pochi. All Rights Reserved.</p>
+
+    </footer>
+
+</body>
+
+</html>
